@@ -1,5 +1,7 @@
 # Spicy Harry — U.S. Market Entry & Go-to-Market Strategy
 
+![Spicy Harry USA](01_Brand_Introduction.png)
+
 ![Project](https://img.shields.io/badge/Project-Completed-brightgreen)
 ![Strategy](https://img.shields.io/badge/Business-Market_Entry-blue)
 ![Industry](https://img.shields.io/badge/Industry-FMCG-orange)
@@ -175,6 +177,23 @@ Based on the case-study revenue scenario:
 - Business Development
 - International Market Entry
 - Distribution Strategy
+
+## Project Visuals
+
+### Market Research & Consumer Insights
+![Market Research](02_Market_Research.png)
+
+### Product Localization Strategy
+![Product Strategy](03_Product_Strategy.png)
+
+### Marketing & Customer Acquisition
+![Marketing Strategy](04_Marketing_Strategy.png)
+
+### Distribution & Market Expansion
+![Distribution Strategy](05_Distribution_Strategy.png)
+
+### Pricing & Revenue Analysis
+![Pricing and Revenue](06_Pricing_Revenue.png)
 
 ## Project Deliverables
 
